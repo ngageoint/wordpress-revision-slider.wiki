@@ -1,0 +1,2 @@
+* Ideally, this should have been created as a Child Theme and not as direct modifications to the Twenty Fourteen theme.
+* Currently, all revisions, including minor edits and auto-saves, are displayed within the revision slider. This should be modified to display only significant content edits. 
